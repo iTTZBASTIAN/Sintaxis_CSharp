@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Ejercicio_1/Ejercicio_1.csproj" />
+  <Project Path="Ejercicio_2/Ejercicio_2.csproj" />
+  <Project Path="Ejercicio_3/Ejercicio_3.csproj" />
+  <Project Path="RetoOperadores/RetoOperadores.csproj" />
+  <Project Path="RetoTiposDatos/RetoTiposDatos.csproj" />
+</Solution>
